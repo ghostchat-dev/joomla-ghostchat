@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension type="plugin" group="system" method="upgrade">
+	<name>System - GhostChat</name>
+	<author>The Chat Widget LLC</author>
+	<creationDate>2026-12-10</creationDate>
+	<copyright>(C) 2026 The Chat Widget LLC</copyright>
+	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+	<authorUrl>https://ghostchat.dev</authorUrl>
+	<version>0.1.0</version>
+	<description>PLG_SYSTEM_GHOSTCHAT_XML_DESCRIPTION</description>
+	<namespace path="src">GhostChat\Plugin\System\GhostChat</namespace>
+	<files>
+		<folder plugin="ghostchat">services</folder>
+		<folder>src</folder>
+		<folder>language</folder>
+		<filename>LICENSE.txt</filename>
+	</files>
+	<config>
+		<fields name="params">
+			<fieldset name="basic" addfilterprefix="GhostChat\Plugin\System\GhostChat\Filter" addruleprefix="GhostChat\Plugin\System\GhostChat\Rule">
+				<field
+					name="intro"
+					type="note"
+					description="PLG_SYSTEM_GHOSTCHAT_INTRO"
+				/>
+				<field
+					name="siteid"
+					type="text"
+					label="PLG_SYSTEM_GHOSTCHAT_FIELD_SITEID_LABEL"
+					description="PLG_SYSTEM_GHOSTCHAT_FIELD_SITEID_DESC"
+					hint="PLG_SYSTEM_GHOSTCHAT_FIELD_SITEID_HINT"
+					filter="siteid"
+					validate="siteid"
+					message="PLG_SYSTEM_GHOSTCHAT_FIELD_SITEID_INVALID"
+					default=""
+				/>
+				<field
+					name="privacy"
+					type="note"
+					description="PLG_SYSTEM_GHOSTCHAT_PRIVACY"
+				/>
+			</fieldset>
+		</fields>
+	</config>
+	<updateservers>
+		<server type="extension" priority="1" name="GhostChat">https://raw.githubusercontent.com/ghostchat-dev/joomla-ghostchat/main/updates.xml</server>
+	</updateservers>
+</extension>

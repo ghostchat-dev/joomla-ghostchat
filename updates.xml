@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<updates>
+	<update>
+		<name>GhostChat</name>
+		<description>GhostChat live chat for Joomla</description>
+		<element>ghostchat</element>
+		<type>plugin</type>
+		<folder>system</folder>
+		<client>site</client>
+		<version>0.1.0</version>
+		<infourl title="GhostChat 0.1.0">https://github.com/ghostchat-dev/joomla-ghostchat/releases/tag/0.1.0</infourl>
+		<downloads>
+			<downloadurl type="full" format="zip">https://github.com/ghostchat-dev/joomla-ghostchat/releases/download/0.1.0/plg_system_ghostchat.zip</downloadurl>
+		</downloads>
+		<tags>
+			<tag>stable</tag>
+		</tags>
+		<maintainer>The Chat Widget LLC</maintainer>
+		<maintainerurl>https://ghostchat.dev</maintainerurl>
+		<targetplatform name="joomla" version="[56]\..*"/>
+		<php_minimum>8.1</php_minimum>
+	</update>
+</updates>
